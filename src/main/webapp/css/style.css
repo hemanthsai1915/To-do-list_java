@@ -1,0 +1,160 @@
+*{
+    margin:0;
+}
+body{
+    /* overflow: hidden; to hide scroll bars and can be done as overflow-x or overflow-y*/
+    margin:0;
+    font-family: cursive;
+}
+.main{
+    height:100vh;
+    background-color:#ECFFE6;
+}
+.header{
+    background-color: #131842;
+    height:15vh;
+}
+
+.navbar-nav{
+    padding-top:3vh;
+    /*text-align: center;*/
+}
+.navbar-nav li{
+    list-style: none;
+    display: inline;
+    padding: 5px;
+    border-radius: 10px;
+    /*margin-left:60px;*/
+    /*margin-right: 60px;*/
+    color:white;
+}
+.navbar-nav li:hover{
+    color:greenyellow;
+}
+.navbar-nav li:active{
+    background-color: cadetblue;
+}
+ 
+a{
+    text-decoration: none;
+    color:white;
+}
+
+.navbar-brand{
+    width: 4em;
+}
+ 
+ 
+ .row{
+    margin:30px;
+ }
+ 
+.row .col1{
+    width: 45%;
+    height: 60vh;
+    float: left;
+    padding:5px;
+    margin:5px;
+   /* background-color: blue;*/
+}
+
+.row .col2{
+    width: 50%;
+    height: 60vh;
+    float: left;
+    /*background-color: blue;*/
+    }
+
+.td{
+	width:4vw;
+}
+#tabletog{
+	display:none;
+}
+.table {
+	width:100%;
+	text-align:center;
+	font-size:11px;
+	border-collapse:collapse;
+	margin:10px;
+	
+}
+.users{
+	font-size:13px;
+	
+}
+.col2 p{
+    margin-top:8px;
+    text-indent: 20px;
+    text-align:justify;
+}
+
+.img{
+    margin:9px;
+    width:268px;
+    height:52vh;
+    border-radius:10px;
+}
+
+input,textarea{
+    width:90%;
+    border-radius:10px;
+    height:5vh;
+}
+
+ 
+button{
+	background-color:rgb(12, 193, 118);
+	height:30px;
+	color:white;
+	border-radius:10px;
+}
+#tarea{
+	border:2px inset black;
+}
+button[type=reset]{
+    background-color:rgb(226, 219, 6);
+    height:30px;
+    color:rgb(12, 0, 0);
+    border-radius:10px;
+    margin-left:28vw;
+    
+}
+
+.mb{
+    margin-bottom:5px;
+}
+h3{
+    padding:5px;
+}
+#customers tr:nth-child(even)
+{
+	background-color:lightgrey;
+}
+#customers tr:hover{
+	background-color:#BB9AB1;
+	
+}
+#customers{
+	font-family: Arial, Helvetica, sans-serif;
+  	border-collapse: collapse;
+  	width: 100%;
+  	overflow-y:auto;
+  	overflow-x:hidden;
+}
+ 
+#customers th,#customers td{
+	border: 1px solid #ddd;
+	padding: 6px;
+	text-align:center;
+}
+ 
+
+ 
+#customers th{
+	background-color: #04AA6D;
+	text-align:left;
+	padding:15px;
+	color:white;
+}
+ 
